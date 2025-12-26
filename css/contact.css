@@ -12,78 +12,25 @@
 /* Big Letter Aqua Heading */
 .Contact h2 {
     color: aqua;
-    font-size: clamp(2.5rem, 6vw, 4rem);
-    text-transform: uppercase;
+    font-size: 3.7rem;
     margin-bottom: 60px;
     text-align: center;
-    letter-spacing: 4px;
-    font-weight: 800;
-    text-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
-}
-
-/* Main Layout Container */
-.contact-content {
-    display: flex;
-    flex-direction: column;
-    gap: 50px;
-    width: 100%;
-    justify-content: space-between;
-}
-
-/* Left Card: Get In Touch */
-.get-in-touch-card {
-    display: flex;
-    background: rgba(255, 255, 255, 0.03);
-    backdrop-filter: blur(10px);
-    /* Frosted glass effect */
-    padding: 50px;
-    border-radius: 24px;
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
-}
-
-.get-in-touch-card h3 {
-    color: aqua;
-    font-size: 2.2rem;
-    margin-bottom: 10px;
     font-weight: 700;
+
 }
 
-.underline {
-    width: 60px;
-    height: 4px;
-    background: aqua;
-    margin-bottom: 40px;
-    border-radius: 2px;
-}
-
-.contact-info-item {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    margin-bottom: 30px;
-    font-size: 1.1rem;
-    color: #e0e0e0;
-    transition: 0.3s;
-}
-
-.contact-info-item:hover {
-    color: aqua;
-    transform: translateX(5px);
-}
-
-/* Right Side: Form */
+/* Contact Form */
 #contactForm {
-    flex: 1.2;
     display: flex;
     flex-direction: column;
     gap: 20px;
+    margin-top: 5rem;
 }
 
 #contactForm input,
 #contactForm textarea {
     width: 100%;
-    padding: 20px;
+    padding: 25px;
     background: rgba(255, 255, 255, 0.05);
     border: 1px solid rgba(255, 255, 255, 0.15);
     border-radius: 16px;
@@ -100,28 +47,31 @@
     box-shadow: 0 0 15px rgba(0, 255, 255, 0.1);
 }
 
-/* Submit Button - Now Aqua */
-.B1 {
-    background-color: aqua;
-    color: #04021A;
-    /* Dark text for contrast */
-    padding: 18px 45px;
-    border: none;
-    border-radius: 12px;
-    font-weight: 700;
-    font-size: 1.1rem;
-    cursor: pointer;
-    align-self: flex-start;
-    transition: all 0.4s ease;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    box-shadow: 0 4px 15px rgba(0, 255, 255, 0.3);
+#contactForm input:hover {
+    transform: scale(1.1);
+    border-color: aqua;
 }
 
-.B1:hover {
-    background-color: #00cccc;
-    transform: translateY(-5px);
-    box-shadow: 0 8px 25px rgba(0, 255, 255, 0.5);
+#contactForm textarea:hover {
+    transform: scale(1.1);
+    border-color: aqua;
+}
+
+/* Submit Button  */
+.Button {
+    width: 100%;
+    padding: 0.9rem 1.7rem;
+    margin-right: 1rem;
+    border-radius: 10px;
+    background-color: #00eeff;
+    color: #04021A;
+}
+
+.Button:hover {
+    transform: scale(1.1);
+    background-color: transparent;
+    color: #00eeff;
+    border: 2px solid #00eeff;
 }
 
 .contact-content p a {
@@ -131,29 +81,20 @@
 /* Responsive Design */
 
 /* Tablets */
-@media (max-width: 992px) {
+@media (max-width: 995px) {
     .contact-content {
         gap: 30px;
         padding: 0 20px;
     }
-}
 
-/* Mobile Devices */
-@media (max-width: 768px) {
-    .contact-content {
-        flex-direction: column;
+    .contact-content p {
+        font-size: 1.8rem;
+        margin-bottom: -12px;
     }
 
-    .Contact h2 {
-        font-size: 2.5rem;
-    }
-
-    .get-in-touch-card {
-        padding: 30px;
-    }
-
-    .B1 {
-        width: 100%;
+    .B-1 {
+        width: 90%;
+        margin-right: 4.4rem;
         align-self: center;
     }
 }

@@ -1,4 +1,4 @@
-/* ---------Global Reset ----------- */
+/* =========Global Reset ========= */
 * {
     margin: 0;
     padding: 0;
@@ -21,7 +21,7 @@ body {
     color: white;
 }
 
-/* ------------Header -----------*/
+/* ========== Header ==========*/
 header {
     position: fixed;
     top: 0;
@@ -57,7 +57,7 @@ header {
     transform: scale(1.1);
 }
 
-/* ------------ Navigation ----------*/
+/* =============== Navigation ==============*/
 nav a {
     font-size: 1.9rem;
     color: white;
@@ -72,7 +72,7 @@ nav a:hover {
     border-bottom: 2px solid #00eeff;
 }
 
-/* ------------- Hamburger ---------- */
+/*============== Hamburger ============== */
 .hamburger {
     display: none;
     flex-direction: column;
@@ -103,7 +103,7 @@ nav a:hover {
 
 /* ===== Home Section ===== */
 .Home {
-    height: 90vh;
+    height: 100vh;
     display: flex;
     align-items: center;
     justify-content: space-evenly;
@@ -208,6 +208,10 @@ p {
         display: flex;
     }
 
+    .name {
+        font-size: 1.9rem;
+    }
+
     nav {
         position: absolute;
         top: 100%;
@@ -253,6 +257,7 @@ p {
     .button {
         justify-content: center;
         gap: 2rem;
+        margin-left: 1.2rem;
     }
 
     .Home img {

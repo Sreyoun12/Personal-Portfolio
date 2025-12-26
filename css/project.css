@@ -1,4 +1,4 @@
-/* ===== Projects Section ===== */
+/* =====Projects Section ===== */
 .Projects {
     padding: 10rem 9%;
     background-color: #04021A;
@@ -61,7 +61,7 @@
     color: #eee;
 }
 
-/* ===== Mobile Styles ===== */
+/* ------ Mobile Styles -------- */
 @media (max-width: 995px) {
     .Projects-container {
         gap: 3rem;
