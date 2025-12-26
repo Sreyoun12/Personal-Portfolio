@@ -1,0 +1,85 @@
+/* ===== Projects Section ===== */
+.Projects {
+    padding: 10rem 9%;
+    background-color: #04021A;
+    color: white;
+}
+
+.Projects-container {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    /* space between heading and project cards */
+}
+
+/* Section heading */
+.Projects-container h2 {
+    font-size: 4rem;
+    font-weight: 700;
+    color: #00eeff;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+/* Individual Project Cards */
+.project-card {
+    background-color: #0b0a2e;
+    border-left: 4px solid #00eeff;
+    border-radius: 1rem;
+    padding: 2rem 3rem;
+    box-shadow: 0 4px 12px rgba(0, 238, 255, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card hover effect */
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 238, 255, 0.4);
+}
+
+/* Project title */
+.project-card h3 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #00eeff;
+    margin-bottom: 1rem;
+}
+
+/* Project type */
+.project-card .type {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: 500;
+    color: #ccc;
+    margin-bottom: 1rem;
+}
+
+/* Project description */
+.project-card p {
+    font-size: 2rem;
+    line-height: 1.6;
+    color: #eee;
+}
+
+/* ===== Mobile Styles ===== */
+@media (max-width: 995px) {
+    .Projects-container {
+        gap: 3rem;
+    }
+
+    .project-card {
+        padding: 2rem;
+    }
+
+    .project-card h3 {
+        font-size: 2rem;
+    }
+
+    .project-card .type {
+        font-size: 1.6rem;
+    }
+
+    .project-card p {
+        font-size: 1.8rem;
+    }
+}

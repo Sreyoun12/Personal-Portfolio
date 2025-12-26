@@ -1,0 +1,75 @@
+.EducationSkills {
+    padding: 8rem 9%;
+    background-color: #0b0a2e;
+    color: white;
+}
+
+.EducationSkills-container h2 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #00eeff;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+/* Cards layout */
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background-color: #04021A;
+    border: 2px solid #00eeff;
+    border-radius: 1.2rem;
+    padding: 2rem;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 2rem;
+    color: #00eeff;
+    margin-bottom: 1rem;
+}
+
+.card ul {
+    list-style: disc;
+    padding-left: 1.5rem;
+    text-align: left;
+    font-size: 1.7rem;
+}
+
+.card ul li {
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    font-size: 1.7rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Mobile */
+@media (max-width: 995px) {
+    .EducationSkills-container h2 {
+        font-size: 3rem;
+    }
+
+    .card h3 {
+        font-size: 1.8rem;
+    }
+
+    .card ul li,
+    .card p {
+        font-size: 1.5rem;
+    }
+
+    .cards-container {
+        grid-template-columns: 1fr;
+    }
+}

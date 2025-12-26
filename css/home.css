@@ -1,0 +1,262 @@
+/* ---------Global Reset ----------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    background-color: #04021A;
+    overflow-x: hidden;
+    color: white;
+}
+
+/* ------------Header -----------*/
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 9%;
+    background-color: rgba(4, 2, 26, 0.9);
+    /* semi-transparent for depth */
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    z-index: 100;
+    transition: all 0.3s ease;
+}
+
+/* Logo */
+.name {
+    display: flex;
+    gap: 0.5rem;
+    font-size: 2rem;
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.oun {
+    color: #00eeff;
+}
+
+.name:hover {
+    transform: scale(1.1);
+}
+
+/* ------------ Navigation ----------*/
+nav a {
+    font-size: 1.9rem;
+    color: white;
+    margin-left: 3.5rem;
+    font-weight: 500;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    border-bottom: 2px solid transparent;
+}
+
+nav a:hover {
+    color: #00eeff;
+    border-bottom: 2px solid #00eeff;
+}
+
+/* ------------- Hamburger ---------- */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 0.4rem;
+}
+
+.hamburger span {
+    display: block;
+    width: 2rem;
+    height: 0.25rem;
+    background-color: white;
+    border-radius: 0.2rem;
+    transition: all 0.3s ease;
+}
+
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* ===== Home Section ===== */
+.Home {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 10rem;
+    padding: 0 4rem;
+    flex-wrap: wrap;
+}
+
+/* Profile Image */
+.Home img {
+    width: 30rem;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #00eeff;
+    box-shadow: 0 0 20px rgba(0, 238, 255, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-right: 5rem;
+}
+
+.Home img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(0, 238, 255, 0.5);
+}
+
+/* Home Content Text */
+.Home-content {
+    max-width: 50rem;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.intro {
+    font-size: 5rem;
+    font-weight: 700;
+}
+
+.hi {
+    margin-left: 12rem;
+}
+
+.me {
+    font-size: 4.5rem;
+    color: #00eeff;
+    margin-top: 0.5rem;
+}
+
+p {
+    font-size: 2.5rem;
+    line-height: 1;
+    color: #ccc;
+}
+
+/* ===== Buttons ===== */
+.button {
+    display: flex;
+    gap: 3rem;
+    margin-left: 5rem;
+    margin-top: 3rem;
+}
+
+.B1,
+.B2 {
+    font-size: 2rem;
+    font-weight: 500;
+    padding: 0.8rem 2.5rem;
+    cursor: pointer;
+    border-radius: 1rem;
+    transition: all 0.3s ease;
+}
+
+.B1 {
+    background-color: #00eeff;
+    color: #04021A;
+    box-shadow: 0 4px 12px rgba(0, 238, 255, 0.4);
+}
+
+.B1:hover {
+    background-color: transparent;
+    color: #00eeff;
+    border: 2px solid #00eeff;
+    transform: scale(1.1);
+}
+
+.B2 {
+    background-color: transparent;
+    color: #00eeff;
+    border: 2px solid #00eeff;
+}
+
+.B2:hover {
+    background-color: #00eeff;
+    color: #04021A;
+    transform: scale(1.1);
+}
+
+/* ===== Mobile Styles ===== */
+@media (max-width: 995px) {
+    .hamburger {
+        display: flex;
+    }
+
+    nav {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 70%;
+        display: none;
+        flex-direction: column;
+        padding: 2rem;
+        gap: 1.5rem;
+        background-color: rgba(4, 2, 26, 0.95);
+        border-left: 3px solid #00eeff;
+        border-bottom: 3px solid #00eeff;
+        border-bottom-left-radius: 2rem;
+        border-top: 0.1rem solid rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+        transition: all 0.3s ease;
+        margin-bottom: 3rem;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        font-size: 2rem;
+        margin: 1rem 0;
+    }
+
+    .Home {
+        margin-top: 5rem;
+        flex-direction: column;
+        gap: 3rem;
+    }
+
+    .hi {
+        margin-right: 9rem;
+    }
+
+    .Home-content {
+        text-align: center;
+    }
+
+    .button {
+        justify-content: center;
+        gap: 2rem;
+    }
+
+    .Home img {
+        width: 23rem;
+        margin-left: 5rem;
+    }
+}

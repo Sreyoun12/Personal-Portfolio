@@ -1,0 +1,140 @@
+/* ===== About Me Section ===== */
+.AboutMe {
+    padding: 10rem 9%;
+    /* spacing from top/bottom and sides */
+    background-color: #0b0a2e;
+    /* dark background */
+    color: white;
+}
+
+/* Container: text and image side by side */
+.AboutMe-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6rem;
+    /* space between image and content */
+    flex-wrap: wrap;
+    flex-direction: row-reverse;
+    /* image on right, text on left */
+}
+
+/* ===== About Me Image ===== */
+.AboutMe-img img {
+    width: 30rem;
+    /* square size */
+    height: 30rem;
+    object-fit: cover;
+    border-radius: 1rem;
+    /* slightly rounded corners */
+    border: 4px solid #00eeff;
+    box-shadow: 0 0 20px rgba(0, 238, 255, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect for image */
+.AboutMe-img img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(0, 238, 255, 0.5);
+}
+
+/* ===== About Me Text Content ===== */
+.AboutMe-content {
+    max-width: 60rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    /* space between heading, paragraphs, buttons */
+}
+
+
+/* Section heading */
+.AboutMe-content h2 {
+    margin-left: 15rem;
+    font-size: 4rem;
+    font-weight: 700;
+    color: #00eeff;
+    margin-bottom: 1.5rem;
+}
+
+/* Paragraph text */
+.AboutMe-content p {
+    font-size: 2rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+/* Highlighted text in paragraphs */
+.AboutMe-content .highlight {
+    color: #00eeff;
+    font-weight: 600;
+}
+
+/* ===== Buttons ===== */
+.AboutMe-content .button {
+    display: flex;
+    gap: 4rem;
+    /* space between buttons */
+    margin-top: 2rem;
+}
+
+/* Button styles (reuse from Home section) */
+.AboutMe-content .B1,
+.AboutMe-content .B2 {
+    font-size: 2rem;
+    padding: 0.6rem 2.5rem;
+    border-radius: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Primary button */
+.AboutMe-content .B1 {
+    background-color: #00eeff;
+    color: #04021A;
+}
+
+.AboutMe-content .B1:hover {
+    transform: scale(1.1);
+    background-color: transparent;
+    color: #00eeff;
+    border: 2px solid #00eeff;
+}
+
+/* Secondary button */
+.AboutMe-content .B2 {
+    background-color: transparent;
+    color: #00eeff;
+    border: 2px solid #00eeff;
+}
+
+.AboutMe-content .B2:hover {
+    transform: scale(1.1);
+    background-color: #00eeff;
+    color: #04021A;
+}
+
+/* ===== Mobile Responsive ===== */
+@media (max-width: 995px) {
+    .AboutMe-container {
+        flex-direction: column;
+        /* stacked vertically on small screens */
+        gap: 4rem;
+        text-align: center;
+    }
+
+    .AboutMe-img img {
+        width: 20rem;
+        /* smaller on mobile */
+        height: 20rem;
+    }
+
+    .AboutMe-content .button {
+        justify-content: center;
+        gap: 2rem;
+    }
+
+    .AboutMe-content h2 {
+        margin: 0;
+    }
+}

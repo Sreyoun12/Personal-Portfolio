@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="CSS\home.css">
+    <link rel="stylesheet" href="CSS\AboutMe.css">
+    <link rel="stylesheet" href="CSS\project.css">
+    <link rel="stylesheet" href="CSS\contact.css">
+    <link rel="stylesheet" href="CSS\Education.css">
+
+</head>
+
+<body>
+
+    <!--------- Header / Navigation -------->
+    <header>
+        <!-- Logo / Name -->
+        <div class="name">
+            <h1>Srey</h1>
+            <h1 class="oun">oun</h1>
+        </div>
+
+        <!-- Hamburger for mobile -->
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav id="nav">
+            <a href="#home" class="active">Home</a>
+            <a href="#aboutMe">About Me</a>
+            <a href="#project">Project</a>
+            <a href="#education">Education&Skill</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!------------------- Home Section ---------------------->
+    <section class="Home" id="home">
+        <!-- Profile Image -->
+        <img src="Image/profile.jpg" alt="profile">
+
+        <!-- Home Content -->
+        <div class="Home-content">
+            <div class="intro">
+                <div class="hi">Hi, I'm</div>
+                <div class="me">Channy Sreyoun.</div>
+            </div>
+
+            <p>Year 2 software engineering student</p>
+            <p>|| Program & Technology enthusiast ||</p>
+
+            <!-- Buttons -->
+            <div class="button">
+                <button class="B1">Contact me</button>
+                <button class="B2">Project</button>
+            </div>
+        </div>
+    </section>
+
+    <!---------------------About Me------------------------->>
+    <section class="AboutMe" id="aboutMe">
+        <div class="AboutMe-container">
+            <!-- About Me Image -->
+            <div class="AboutMe-img">
+                <img src="Image/profile.jpg" alt="profile">
+            </div>
+
+            <!-- About Me Content -->
+            <div class="AboutMe-content">
+                <h2>About Me</h2>
+                <p>
+                    Hi! I'm <span class="highlight">Channy Sreyoun</span>, a Year 2 Software
+                    Engineering student focused on learning and applying modern web and software development
+                    technologies.
+                    I work with HTML, CSS, JavaScript, and C/C++, and I am currently expanding my knowledge in React and
+                    Python through projects and continuous practice.
+                </p>
+                <p>
+                    My goal is to build well-structured, practical applications while steadily improving my
+                    problem-solving and development skills.
+                </p>
+                <div class="button">
+                    <button class="B1">Download CV</button>
+                    <button class="B2">Contact Me</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!---------------------project------------------------->>
+    <section class="Projects" id="project">
+        <div class="Projects-container">
+            <h2>Projects</h2>
+
+            <div class="project-card">
+                <h3>Introduce to Robot Arm Concept</h3>
+                <span class="type">Coursework / Learning Project</span>
+                <p>
+                    Learn the basic concepts of robot arm movement and servo motor control
+                    through class exercises, demonstration, and project.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Data Structures Practice (BST)</h3>
+                <span class="type">Major Coursework Project / Programming Exercise</span>
+                <p>
+                    Practiced implementing basic Binary Search Tree operations in C++
+                    to understand recursion, traversal, and memory management.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Mini Calculator Using Logic Gates</h3>
+                <span class="type">Programming Exercise</span>
+                <p>
+                    It is a mini calculator using basic logic gates, focusing on digital logic,
+                    binary operations, and combinational circuit design.
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-------------------------Education------------------------>>
+    <section class="EducationSkills" id="education">
+        <div class="EducationSkills-container">
+            <h2> Education & Skills</h2>
+
+            <div class="cards-container">
+                <!-- Education Card -->
+                <div class="card">
+                    <h3>Education</h3>
+                    <p><strong>CADT</strong> - Bachelor of Computer Science</p>
+                    <p>Software Engineering | Year 2 Undergraduate Student</p>
+                    <p>2025 - 2028</p>
+                </div>
+
+                <!-- Programming Skills Card -->
+                <div class="card">
+                    <h3>Programming</h3>
+                    <ul>
+                        <li>C / C++ - basics & memory</li>
+                        <li>Data Structures & Algorithms</li>
+                        <li>Computer Architecture</li>
+                    </ul>
+                </div>
+
+                <!-- Web Skills Card -->
+                <div class="card">
+                    <h3>Web Development</h3>
+                    <ul>
+                        <li>HTML & CSS</li>
+                        <li>JavaScript (Basics)</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </div>
+
+                <!-- Tools & Soft Skills Card -->
+                <div class="card">
+                    <h3>Tools & Soft Skills</h3>
+                    <ul>
+                        <li>Git & GitHub</li>
+                        <li>VS Code</li>
+                        <li>Figma</li>
+                        <li>Problem Solving & Collaboration</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!---------------------------Contact Me------------------------------->>
+    <section class="Contact" id="contact">
+        <div class="Contact-container">
+            <h2>Contact Me</h2>
+
+            <div class="contact-content">
+                <p>If you want to reach me, send a message below or email me directly at
+                    <a href="mailto:sreyounchanny1@gmail.com">sreyounchanny1@gmail.com</a>.
+                </p>
+
+                <form id="contactForm">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="B1">Send Message</button>
+                </form>
+
+                <p id="formMessage" class="form-message"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Link JS file -->
+    <script src="JS/main.js"></script>
+</body>
+
+</html>
